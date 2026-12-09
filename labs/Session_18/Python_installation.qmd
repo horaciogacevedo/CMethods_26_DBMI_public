@@ -1,0 +1,33 @@
+---
+title:  "Python"
+author: "Horacio Gomez-Acevedo"
+format: html
+---
+
+# Installing Python
+
+The first source is the official Python website. You can download the latest version of Python from [python.org](https://www.python.org/downloads/). Make sure to choose the version that is compatible with your operating system (Windows, macOS, or Linux).
+
+The second source is Anaconda, which is a popular distribution of Python that comes with many useful libraries and tools for data science and machine learning. You can download Anaconda from [anaconda.com](https://www.anaconda.com/products/distribution).
+
+The third source is miniforge, which is a minimal installer for conda. It allows you to create isolated Python environments and manage packages easily. You can download miniforge from [miniforge's GitHub page](https://github.com/conda-forge/miniforge).
+
+The fourth source is uv, which is a tool for managing multiple versions of Python on your system. You can install uv by following the instructions on [uv's GitHub page](https://github.com/astral-sh/uv).
+
+# Installing an IDE
+
+There are a number of Integrated Development Environments (IDEs) available for Python. Some popular options include:  
+
++ **PyCharm**: A powerful IDE for Python development, available in both free and paid versions. You can download it from [jetbrains.com/pycharm](https://www.jetbrains.com/pycharm/).
+
++ **Visual Studio Code (VS Code)**: A lightweight and versatile code editor that supports Python through extensions. You can download it from [code.visualstudio.com](https://code.visualstudio.com/).
+
++ **Positron**: A simple and user-friendly IDE for Python, suitable for beginners. You can download it from [positron.com](https://positron.com/).
+
++ **Spyder**: An IDE specifically designed for scientific computing and data analysis in Python. You can download it from [spyder-ide.org](https://www.spyder-ide.org/).
+
+
+
+## Use of AI
+
+Your instructor used an AI tool to help generate the content of this document. The AI was used to provide information on Python installation and IDE options, but the final content was reviewed and edited by the instructor to ensure accuracy and clarity.
